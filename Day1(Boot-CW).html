@@ -1,0 +1,62 @@
+<!--Class Work Problem:
+ Design a simple personal profile section for a homepage using Bootstrap.
+It should have:
+A container that centers the content with spacing.
+A row with two unequal columns:
+The left column (4 parts wide) should display a profile image.
+The right column (8 parts wide) should display the person’s name and a short bio.
+Make sure the layout looks good on both desktop and mobile devices. 
+On smaller screens, the image and bio should stack one on top of the other.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+     <style>
+        body
+        {
+           background-color: rgb(239, 239, 99);  
+        }
+        .container
+        {
+            margin-top: 20px;
+            background-color: white;
+            padding: 30px;
+        }
+        h2 
+        {
+            color: #007bff; 
+            font-weight: bold;
+        }
+        p
+        {
+            line-height: 1.4;
+            letter-spacing: 1px;
+            align-content: justify;
+        }
+        img
+        {
+            border:2px solid #007bff;
+        }
+     </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <img src="https://randolphregionalvet.dvmpreview.com/wp-content/uploads/sites/66/2024/12/421-4212617_person-placeholder-image-transparent-hd-png-download.png"
+                 alt="placeholder"
+                 class="img-fluid">
+            </div>
+            <div class="col-md-8">
+                <h2>Adithya G</h2>
+                <p> I'm a passionate MCA student interested in full-stack development and community-driven technology projects.I enjoy learning,coding,
+                     and collaborating to create meaningful digital solutions.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
