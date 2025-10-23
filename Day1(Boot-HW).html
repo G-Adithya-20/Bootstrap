@@ -1,0 +1,110 @@
+<!--  Create a simple responsive webpage layout for a Food Delivery Service homepage using Bootstrap's grid system. Your layout should have:
+
+A header with the brand name on the left and two navigation links ("Home", "Contact") on the right.
+A main section with two unequal columns:
+The left column (8 parts wide) should have a welcome message and a short paragraph about the service.
+The right column (4 parts wide) should contain a sample food image (use any sample image).
+A footer with a centered copyright.
+Make sure the layout looks good on both desktop and mobile. On smaller screens, stack the columns one on top of the other. --->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uber Eats!</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+
+  <style>
+    body {
+     background: white;
+     word-spacing: 1.2px;
+     text-align: justify;
+     line-height: 30px;
+    }
+
+    header {
+      background-color: #141e30;
+      color: white;
+      padding: 15px 0 20px;
+    }
+    header h2 {
+      margin: 0;
+      font-weight: bold;
+    }
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    header a:hover {
+      cursor: pointer;
+      text-decoration: none;
+    }
+    main {
+      background-color: white;
+      padding: 40px;
+      margin-top: 50px;
+      border-radius: 10px;
+      border:2px inset black;
+    }
+
+    img { 
+      border-radius: 10px;
+    }
+    footer {
+      color: black;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 180px;
+    }
+  </style>
+</head>
+<body>
+
+  <!--Header-->
+  <header>
+    <div class="container">
+      <div class="row">
+        
+        <div class="col-6">
+          <h2>Uber Eats</h2>
+        </div>
+
+        <div class="col-6 text-right">
+          <a href="#">Home</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!--Main-->
+  <main class="container">
+    <div class="row">
+
+      <!--Left-->
+      <div class="col-md-8">
+        <h3>Welcome to Uber Eats!</h3>
+        <p>
+          Enjoy your favorite meals delivered hot and fresh right to your doorstep! 
+          Uber Eats connects you with the best restaurants in town, offering fast delivery and top-quality dishes. 
+          Sit back, relax, and let us bring delicious food to you.
+        </p>
+      </div>
+
+      <!--Right-->
+      <div class="col-md-4">
+        <img src="https://media.istockphoto.com/id/1457979959/photo/snack-junk-fast-food-on-table-in-restaurant-soup-sauce-ornament-grill-hamburger-french-fries.jpg?s=612x612&w=0&k=20&c=QbFk2SfDb-7oK5Wo9dKmzFGNoi-h8HVEdOYWZbIjffo=" 
+             alt="Sample Food" 
+             class="img-fluid">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Uber Eats. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
